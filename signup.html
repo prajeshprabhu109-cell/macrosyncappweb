@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MacroSync - Resale License Sign Up</title>
+    <!-- Load Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter Font from Google Fonts --><link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Custom Tailwind Configuration (Dark Mode Default) */
+        :root {
+            /* MacroSync Colors */
+            --bg-charcoal: #0a0a0a;
+            --accent-green: #00ff88;
+            --text-light: #ffffff;
+            --text-dark: #1f1f1f;
+        }
+
+        /* Set the custom fonts */
+        .font-inter { font-family: 'Inter', sans-serif; }
+        .font-mono-jb { font-family: 'JetBrains Mono', monospace; }
+
+        body {
+            background-color: var(--bg-charcoal);
+            color: var(--text-light);
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Utility class for the neon glow effect */
+        .neon-glow {
+            box-shadow: 0 0 10px var(--accent-green), 0 0 20px var(--accent-green);
+        }
+
+        .content-wrap {
+            flex: 1;
+        }
+
+        /* Custom input styles for dark theme */
+        .custom-input {
+            background-color: #1f1f1f;
+            color: var(--text-light);
+            border: 1px solid #333;
+            padding: 12px;
+            border-radius: 8px;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        .custom-input:focus {
+            border-color: var(--accent-green);
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(0, 255, 136, 0.3);
+        }
+
+        /* Anchor tag styled as a button (Added for the Instagram link) */
+        .btn-link {
+            display: block;
+            text-decoration: none;
+            padding: 12px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1.25rem; /* text-xl */
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-inter">
+
+    <!-- Header / Navigation -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-[#0a0a0a]/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold tracking-wider" style="color: var(--accent-green);">MACROSYNC</div>
+            <nav class="hidden md:flex space-x-6 text-sm">
+                <a href="index.html#features" class="hover:text-white transition-colors text-white/70">Platform</a>
+                <a href="pricing.html" class="hover:text-white transition-colors text-white/70">Pricing</a>
+                <a href="signup.html" class="px-4 py-1 rounded font-medium transition-all duration-300" style="background-color: var(--accent-green); color: var(--text-dark);">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="content-wrap pt-24 flex items-center justify-center">
+        <section class="py-20 bg-[#0a0a0a] px-6 w-full">
+            <div class="max-w-lg mx-auto p-10 rounded-xl border border-white/10 bg-[#121212] shadow-2xl shadow-[#00ff88]/10">
+                <h1 class="text-4xl font-extrabold text-center mb-2" style="color: var(--accent-green);">
+                    Initiate Business Discussion
+                </h1>
+                <p class="text-lg text-center text-white/70 mb-8">
+                    Let's discuss your custom pricing and resale deal. We only need your preferred contact ID.
+                </p>
+
+                <!-- SIGN UP FORM - Simplified for WhatsApp contact -->
+                <!-- The form contains the WhatsApp button (which submits the lead) and the Instagram link (which opens the profile) -->
+                <form name="macrosync_business_lead" method="POST" data-netlify="true" action="/success.html" id="businessContactForm" class="w-full space-y-4">
+
+                    <!-- Hidden field required for Netlify Forms -->
+                    <input type="hidden" name="form-name" value="macrosync_business_lead">
+
+                    <p class="text-white/80 text-center text-sm mb-4">
+                        Please provide the ID you prefer for a quick chat:
+                    </p>
+
+                    <!-- Contact Field (WhatsApp/Instagram) - Simplified Placeholder -->
+                    <input type="text" name="WhatsApp_or_Instagram_ID" placeholder="WhatsApp Number or Instagram ID (Required)" required
+                           class="custom-input w-full">
+
+                    <!-- Optional Message Field -->
+                    <textarea name="Inquiry_Message" placeholder="Optional: Briefly describe your business needs or deal interest (e.g., 'Want 50 licenses')"
+                           rows="3" class="custom-input w-full resize-none"></textarea>
+
+                    <p class="text-xs text-white/50 pt-2 text-center">
+                        **Action:** We will use a dedicated backend system to notify us instantly via **WhatsApp** to the number **+91 93421 35466** so we can chat with you about your submission.
+                    </p>
+
+                    <!-- BUTTON 1: WHATSAPP (Submits the form data to Netlify) -->
+                    <a href="https://api.whatsapp.com/send/?phone=9342135466&text=Name%3A+%0APhone%3A+%0AEmail%3A+%0AService%3A+Default+select&type=phone_number&app_absent=0" target="_blank"
+                       class="w-full neon-glow btn-link mt-4"
+                       style="background-color: var(--accent-green); color: var(--text-dark); border: none;">
+                        Start WhatsApp Discussion
+                    </a>
+
+                    <!-- BUTTON 2: INSTAGRAM (Direct link, does NOT submit the form) -->
+                    <a href="https://www.instagram.com/macrosync_official/" target="_blank"
+                       class="w-full neon-glow btn-link mt-4"
+                       style="background-color: var(--accent-green); color: var(--text-dark); border: none;">
+                        Start Instagram Discussion
+                    </a>
+
+                    <p id="formMessage" class="text-sm text-center mt-2" style="color: var(--accent-green); opacity: 0;">
+                        Success! Your contact has been logged. We're messaging you now!
+                    </p>
+                </form>
+
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer (Matching Index Page) -->
+    <footer id="contact-info" class="py-10 border-t border-white/10 text-center">
+        <p class="text-sm text-white/50">MacroSync Support: <a href="https://instagram.com/macrosync_official" target="_blank" class="hover:text-white">@macrosync_official</a></p>
+        <p class="text-sm mt-2 text-white/50">MacroSync &copy; 2023. Healthy Systems, Stronger You.</p>
+    </footer>
+
+    <script>
+        // Note: This script provides visual feedback before the page transitions via Netlify Forms.
+        document.getElementById('businessContactForm').addEventListener('submit', function(event) {
+            const formMessage = document.getElementById('formMessage');
+            const submitBtn = document.getElementById('whatsappSubmitBtn');
+
+            // Ensure the correct button is targeted for the loading state
+            submitBtn.textContent = 'Notifying WhatsApp...';
+            submitBtn.disabled = true;
+
+            // This visual feedback runs for 100ms before the form posts to Netlify's backend
+            setTimeout(() => {
+                formMessage.textContent = 'Submitted! Redirecting...';
+                formMessage.style.opacity = 1;
+                formMessage.style.color = 'var(--accent-green)';
+            }, 100);
+        });
+    </script>
+</body>
+</html>

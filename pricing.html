@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MacroSync - Pricing & Resale</title>
+    <!-- Load Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter Font from Google Fonts --><link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Custom Tailwind Configuration (Dark Mode Default) */
+        :root {
+            /* MacroSync Colors */
+            --bg-charcoal: #0a0a0a;
+            --accent-green: #00ff88;
+            --text-light: #ffffff;
+            --text-dark: #1f1f1f;
+        }
+
+        /* Set the custom fonts */
+        .font-inter { font-family: 'Inter', sans-serif; }
+        .font-mono-jb { font-family: 'JetBrains Mono', monospace; }
+
+        body {
+            background-color: var(--bg-charcoal);
+            color: var(--text-light);
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Utility class for the neon glow effect */
+        .neon-glow {
+            box-shadow: 0 0 10px var(--accent-green), 0 0 20px var(--accent-green);
+        }
+
+        .content-wrap {
+            flex: 1;
+        }
+
+        /* Anchor tag styled as a button */
+        .btn-link {
+            display: block;
+            text-decoration: none;
+            padding: 12px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1.125rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-inter">
+
+    <!-- Header / Navigation (Matching Index Page) -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-[#0a0a0a]/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold tracking-wider" style="color: var(--accent-green);">MACROSYNC</div>
+            <nav class="hidden md:flex space-x-6 text-sm">
+                <!-- Links back to the main page --><a href="index.html#features" class="hover:text-white transition-colors text-white/70">Platform</a>
+                <a href="pricing.html" class="px-4 py-1 rounded font-medium transition-all duration-300" style="background-color: var(--accent-green); color: var(--text-dark);">Pricing</a>
+                <a href="signup.html" class="hover:text-white transition-colors text-white/70">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="content-wrap pt-24">
+        <section id="pricing" class="py-20 bg-[#0a0a0a] px-6">
+            <h1 class="text-6xl font-extrabold text-center mb-4" style="color: var(--text-light);">
+                Simple Pricing. <span style="color: var(--accent-green);">Massive Potential.</span>
+            </h1>
+            <p class="text-xl text-center text-white/70 mb-16 max-w-2xl mx-auto">
+                Choose the plan that fits your health goals or business model.<br>
+                DM us on Instagram
+            </p>
+            <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- Pricing Card 1: Personal Use -->
+                <div class="p-8 rounded-xl border border-white/10 bg-[#121212] flex flex-col items-center text-center transition-all hover:shadow-2xl hover:shadow-[#00d4ff]/20">
+                    <h3 class="text-3xl font-bold mb-4">Personal Use</h3>
+                    <p class="text-5xl font-extrabold mb-8" style="color: #00d4ff;">₹500</p>
+                    <ul class="text-white/80 space-y-3 mb-10 text-left w-full">
+                        <li class="flex items-center"><svg class="w-5 h-5 mr-3" style="color: var(--accent-green);" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>Full MacroSync Access</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 mr-3" style="color: var(--accent-green);" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>Personal Goal Setting</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 mr-3" style="color: var(--accent-green);" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>Single User License</li>
+                    </ul>
+                    <!-- Button changed to anchor tag linking to signup.html -->
+                    <a href="signup.html" class="btn-link w-full"
+                            style="background-color: #00d4ff; color: var(--text-dark); border: none;">
+                        Get Personal Access
+                    </a>
+                </div>
+
+                <!-- Pricing Card 2: Gym/Fitness Center Use (Resale/Business) -->
+                <div class="p-8 rounded-xl border border-white/10 bg-[#121212] flex flex-col items-center text-center transition-all hover:shadow-2xl hover:shadow-[#00ff88]/20 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-[#00ff88] text-black text-xs font-bold py-1 px-4 transform translate-x-1/4 -translate-y-1/2 rotate-45 shadow-lg">BEST VALUE</div>
+                    <h3 class="text-3xl font-bold mb-4" style="color: var(--accent-green);">Gyms & Centers (Resale)</h3>
+                    <p class="text-5xl font-extrabold mb-8" style="color: var(--accent-green);">₹1000</p>
+                    <ul class="text-white/80 space-y-3 mb-6 text-left w-full">
+                        <li class="flex items-center"><svg class="w-5 h-5 mr-3" style="color: var(--accent-green);" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>All Personal Features</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 mr-3" style="color: var(--accent-green);" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>Multi-User Management</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 mr-3" style="color: var(--accent-green);" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg><strong class="text-white">Exclusive Resale Rights</strong></li>
+                    </ul>
+                    <p class="text-sm font-mono-jb text-white/50 mb-8 mt-auto">Get it as an app or sell it to YOUR clients at <strong style="color: var(--accent-green);">YOUR price</strong> – keeping 100% of the profit.</p>
+                    <!-- Button changed to anchor tag linking to signup.html -->
+                    <a href="signup.html" class="btn-link w-full neon-glow"
+                            style="background-color: var(--accent-green); color: var(--text-dark); border: none;">
+                        Unlock Resale & Pro Features
+                    </a>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer (Matching Index Page) -->
+    <footer id="signup" class="py-20 border-t border-white/10 text-center mt-auto">
+        <h2 class="text-4xl font-bold mb-4">Start Syncing Your Health Today.</h2>
+        <p class="text-lg text-white/70 mb-8">Join the movement toward truly intelligent nutrition.</p>
+        <!-- Button changed to anchor tag linking to signup.html -->
+        <a href="https://www.instagram.com/macrosync_official/" class="px-8 py-3 rounded-full text-xl font-semibold transition-all duration-300 neon-glow btn-link inline-block"
+                style="background-color: var(--accent-green); color: var(--text-dark); border: none;">
+            Get MacroSync Pro
+        </a>
+        <p class="text-sm mt-8 text-white/50">MacroSync &copy; 2023. Healthy Systems, Stronger You.</p>
+    </footer>
+
+</body>
+</html>
